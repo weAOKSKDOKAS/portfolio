@@ -1,0 +1,19 @@
+# Never commit secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*.json
+secrets*
+# Drafts and private notes
+_private/
+*.private.md
+# Machine junk
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
+node_modules/
